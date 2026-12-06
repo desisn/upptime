@@ -124,7 +124,7 @@
     "uptime": "99.44%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "92.06%",
+    "uptimeMonth": "93.78%",
     "uptimeYear": "97.28%",
     "time": 6042,
     "timeDay": 1112,
@@ -262,10 +262,10 @@
     "url": "https://hannovers-steuerberater.de",
     "icon": "https://icons.duckduckgo.com/ip3/hannovers-steuerberater.de.ico",
     "slug": "hannovers-steuerberater-de",
-    "status": "up",
-    "uptime": "98.84%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "down",
+    "uptime": "98.85%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "98.80%",
     "uptimeYear": "98.90%",
     "time": 900,
@@ -335,7 +335,8 @@
       "2026-10-28": 333,
       "2026-11-04": 312,
       "2026-11-21": 253,
-      "2026-11-25": 272
+      "2026-11-25": 272,
+      "2026-12-06": 1
     }
   },
   {
