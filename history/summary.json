@@ -14,7 +14,7 @@
     "timeDay": 837,
     "timeWeek": 1430,
     "timeMonth": 2899,
-    "timeYear": 1070,
+    "timeYear": 1071,
     "dailyMinutesDown": {
       "2026-01-30": 57,
       "2026-03-26": 251,
@@ -39,7 +39,7 @@
     "timeDay": 1640,
     "timeWeek": 1314,
     "timeMonth": 1313,
-    "timeYear": 1256,
+    "timeYear": 1257,
     "dailyMinutesDown": {
       "2025-12-24": 27,
       "2026-01-03": 38,
@@ -129,7 +129,7 @@
     "timeDay": 1099,
     "timeWeek": 990,
     "timeMonth": 997,
-    "timeYear": 5533,
+    "timeYear": 5522,
     "dailyMinutesDown": {
       "2025-12-24": 27,
       "2026-01-03": 38,
@@ -219,7 +219,7 @@
     "timeDay": 933,
     "timeWeek": 745,
     "timeMonth": 1412,
-    "timeYear": 2007,
+    "timeYear": 2009,
     "dailyMinutesDown": {
       "2026-01-18": 72,
       "2026-01-19": 69,
@@ -243,7 +243,7 @@
     "timeDay": 820,
     "timeWeek": 730,
     "timeMonth": 738,
-    "timeYear": 767,
+    "timeYear": 768,
     "dailyMinutesDown": {
       "2026-01-30": 57,
       "2026-02-02": 74,
@@ -259,17 +259,17 @@
     "url": "https://hannovers-steuerberater.de",
     "icon": "https://icons.duckduckgo.com/ip3/hannovers-steuerberater.de.ico",
     "slug": "hannovers-steuerberater-de",
-    "status": "down",
-    "uptime": "98.83%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "96.09%",
-    "uptimeMonth": "97.64%",
-    "uptimeYear": "98.75%",
+    "status": "up",
+    "uptime": "98.82%",
+    "uptimeDay": "81.30%",
+    "uptimeWeek": "93.42%",
+    "uptimeMonth": "97.02%",
+    "uptimeYear": "98.70%",
     "time": 910,
-    "timeDay": 1328,
-    "timeWeek": 1088,
-    "timeMonth": 1044,
-    "timeYear": 909,
+    "timeDay": 1147,
+    "timeWeek": 1074,
+    "timeMonth": 1042,
+    "timeYear": 910,
     "dailyMinutesDown": {
       "2025-12-24": 26,
       "2026-01-03": 38,
@@ -335,7 +335,7 @@
       "2026-11-25": 272,
       "2026-12-06": 369,
       "2026-12-18": 394,
-      "2026-12-22": 1
+      "2026-12-22": 269
     }
   },
   {
@@ -353,7 +353,7 @@
     "timeDay": 3459,
     "timeWeek": 3189,
     "timeMonth": 3051,
-    "timeYear": 2991,
+    "timeYear": 2992,
     "dailyMinutesDown": {
       "2026-03-10": 23
     }
