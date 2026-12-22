@@ -12,7 +12,7 @@
     "uptimeYear": "99.65%",
     "time": 1015,
     "timeDay": 837,
-    "timeWeek": 1389,
+    "timeWeek": 1430,
     "timeMonth": 2899,
     "timeYear": 1070,
     "dailyMinutesDown": {
@@ -37,7 +37,7 @@
     "uptimeYear": "98.16%",
     "time": 1222,
     "timeDay": 1640,
-    "timeWeek": 1342,
+    "timeWeek": 1314,
     "timeMonth": 1313,
     "timeYear": 1256,
     "dailyMinutesDown": {
@@ -127,7 +127,7 @@
     "uptimeYear": "97.30%",
     "time": 5892,
     "timeDay": 1099,
-    "timeWeek": 1012,
+    "timeWeek": 990,
     "timeMonth": 997,
     "timeYear": 5533,
     "dailyMinutesDown": {
@@ -217,7 +217,7 @@
     "uptimeYear": "99.95%",
     "time": 1770,
     "timeDay": 933,
-    "timeWeek": 778,
+    "timeWeek": 745,
     "timeMonth": 1412,
     "timeYear": 2007,
     "dailyMinutesDown": {
@@ -241,7 +241,7 @@
     "uptimeYear": "99.67%",
     "time": 763,
     "timeDay": 820,
-    "timeWeek": 756,
+    "timeWeek": 730,
     "timeMonth": 738,
     "timeYear": 767,
     "dailyMinutesDown": {
@@ -259,15 +259,15 @@
     "url": "https://hannovers-steuerberater.de",
     "icon": "https://icons.duckduckgo.com/ip3/hannovers-steuerberater.de.ico",
     "slug": "hannovers-steuerberater-de",
-    "status": "up",
+    "status": "down",
     "uptime": "98.83%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "96.10%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "96.09%",
     "uptimeMonth": "97.64%",
     "uptimeYear": "98.75%",
     "time": 910,
     "timeDay": 1328,
-    "timeWeek": 1111,
+    "timeWeek": 1088,
     "timeMonth": 1044,
     "timeYear": 909,
     "dailyMinutesDown": {
@@ -334,7 +334,8 @@
       "2026-11-21": 253,
       "2026-11-25": 272,
       "2026-12-06": 369,
-      "2026-12-18": 394
+      "2026-12-18": 394,
+      "2026-12-22": 1
     }
   },
   {
@@ -350,7 +351,7 @@
     "uptimeYear": "100.00%",
     "time": 3056,
     "timeDay": 3459,
-    "timeWeek": 3273,
+    "timeWeek": 3189,
     "timeMonth": 3051,
     "timeYear": 2991,
     "dailyMinutesDown": {
