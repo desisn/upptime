@@ -13,7 +13,7 @@
     "time": 1017,
     "timeDay": 815,
     "timeWeek": 1496,
-    "timeMonth": 2834,
+    "timeMonth": 2893,
     "timeYear": 1071,
     "dailyMinutesDown": {
       "2026-01-30": 57,
@@ -34,11 +34,11 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "98.16%",
+    "uptimeYear": "98.17%",
     "time": 1223,
     "timeDay": 1205,
     "timeWeek": 1382,
-    "timeMonth": 1313,
+    "timeMonth": 1306,
     "timeYear": 1258,
     "dailyMinutesDown": {
       "2026-01-03": 38,
@@ -123,12 +123,12 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "97.30%",
+    "uptimeYear": "97.31%",
     "time": 5878,
     "timeDay": 977,
     "timeWeek": 1046,
-    "timeMonth": 995,
-    "timeYear": 5501,
+    "timeMonth": 993,
+    "timeYear": 5483,
     "dailyMinutesDown": {
       "2026-01-03": 38,
       "2026-01-05": 16,
@@ -216,7 +216,7 @@
     "time": 1771,
     "timeDay": 725,
     "timeWeek": 836,
-    "timeMonth": 1369,
+    "timeMonth": 1352,
     "timeYear": 2005,
     "dailyMinutesDown": {
       "2026-01-18": 72,
@@ -240,7 +240,7 @@
     "time": 763,
     "timeDay": 639,
     "timeWeek": 754,
-    "timeMonth": 734,
+    "timeMonth": 731,
     "timeYear": 768,
     "dailyMinutesDown": {
       "2026-01-30": 57,
@@ -257,16 +257,16 @@
     "url": "https://hannovers-steuerberater.de",
     "icon": "https://icons.duckduckgo.com/ip3/hannovers-steuerberater.de.ico",
     "slug": "hannovers-steuerberater-de",
-    "status": "up",
+    "status": "down",
     "uptime": "98.82%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "93.42%",
     "uptimeMonth": "97.02%",
     "uptimeYear": "98.70%",
     "time": 912,
     "timeDay": 1002,
     "timeWeek": 1121,
-    "timeMonth": 1043,
+    "timeMonth": 1042,
     "timeYear": 910,
     "dailyMinutesDown": {
       "2026-01-03": 38,
@@ -332,7 +332,8 @@
       "2026-11-25": 272,
       "2026-12-06": 369,
       "2026-12-18": 394,
-      "2026-12-22": 269
+      "2026-12-22": 269,
+      "2026-12-24": 0
     }
   },
   {
@@ -349,7 +350,7 @@
     "time": 3053,
     "timeDay": 3105,
     "timeWeek": 3387,
-    "timeMonth": 3073,
+    "timeMonth": 3060,
     "timeYear": 2992,
     "dailyMinutesDown": {
       "2026-03-10": 23
